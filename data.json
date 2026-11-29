@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-28T13:58:04+00:00",
+ "generated": "2026-11-29T14:00:09+00:00",
  "last_full": "2026-11-25",
  "layers": [
   "stedenbouwkundig",
   "verkaveling"
  ],
  "min_date": "2025-01-01",
- "count": 2263,
+ "count": 2264,
  "oo_status": [
   {
    "commune": "Hoeilaart",
@@ -15,8 +15,8 @@
    "count": 6,
    "errors": [],
    "warnings": [],
-   "last_ok": "2026-11-28",
-   "last_found": "2026-11-28"
+   "last_ok": "2026-11-29",
+   "last_found": "2026-11-29"
   },
   {
    "commune": "Huldenberg",
@@ -25,8 +25,8 @@
    "count": 3,
    "errors": [],
    "warnings": [],
-   "last_ok": "2026-11-28",
-   "last_found": "2026-11-28"
+   "last_ok": "2026-11-29",
+   "last_found": "2026-11-29"
   },
   {
    "commune": "Tervuren",
@@ -35,8 +35,8 @@
    "count": 2,
    "errors": [],
    "warnings": [],
-   "last_ok": "2026-11-28",
-   "last_found": "2026-11-28"
+   "last_ok": "2026-11-29",
+   "last_found": "2026-11-29"
   },
   {
    "commune": "Overijse",
@@ -48,8 +48,8 @@
    "count": 4,
    "errors": [],
    "warnings": [],
-   "last_ok": "2026-11-28",
-   "last_found": "2026-11-28"
+   "last_ok": "2026-11-29",
+   "last_found": "2026-11-29"
   },
   {
    "commune": "Bertem",
@@ -64,7 +64,7 @@
  ],
  "records": [
   {
-   "id": 1035204,
+   "id": 1035207,
    "projectnummer": "2026112887",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -85,7 +85,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026112887/inhoud-aanvraag"
   },
   {
-   "id": 1023088,
+   "id": 1023089,
    "projectnummer": "2026092449",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -106,7 +106,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026092449/inhoud-aanvraag"
   },
   {
-   "id": 1040414,
+   "id": 1040418,
    "projectnummer": "2026122118",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -127,7 +127,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026122118/inhoud-aanvraag"
   },
   {
-   "id": 1016803,
+   "id": 1016804,
    "projectnummer": "2026082780",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -169,7 +169,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2025142473/inhoud-aanvraag"
   },
   {
-   "id": 1040508,
+   "id": 1040512,
    "projectnummer": "2026122313",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -190,7 +190,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026122313/inhoud-aanvraag"
   },
   {
-   "id": 1043313,
+   "id": 1043320,
    "projectnummer": "2026127736",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bomen vellen die geen deel uitmaken van een bos en/of bodemreliëf wijzigen",
@@ -211,7 +211,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026127736/inhoud-aanvraag"
   },
   {
-   "id": 1031936,
+   "id": 1031939,
    "projectnummer": "2026107280",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Functiewijziging zonder verbouwingswerken",
@@ -232,7 +232,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026107280/inhoud-aanvraag"
   },
   {
-   "id": 1042040,
+   "id": 1042045,
    "projectnummer": "2026125266",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bomen vellen die geen deel uitmaken van een bos en/of bodemreliëf wijzigen",
@@ -274,7 +274,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026038511/inhoud-aanvraag"
   },
   {
-   "id": 1029192,
+   "id": 1029194,
    "projectnummer": "2026102743",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden van bijgebouwen, niet-overdekte lage constructies of wijzigen van andere beperkte handelingen",
@@ -295,7 +295,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026102743/inhoud-aanvraag"
   },
   {
-   "id": 1029780,
+   "id": 1029782,
    "projectnummer": "2026103676",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -316,7 +316,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026103676/inhoud-aanvraag"
   },
   {
-   "id": 1035389,
+   "id": 1035392,
    "projectnummer": "2026113263",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bomen vellen die geen deel uitmaken van een bos en/of bodemreliëf wijzigen",
@@ -337,7 +337,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026113263/inhoud-aanvraag"
   },
   {
-   "id": 1042046,
+   "id": 1042051,
    "projectnummer": "2026125286",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bomen vellen die geen deel uitmaken van een bos en/of bodemreliëf wijzigen",
@@ -41736,7 +41736,7 @@
    "omschrijving_projecttype": "Melding omgevingsproject",
    "datum_indiening": "2018-04-13",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "9ZQncWDsQQirERoJCaKWXQ",
@@ -41757,7 +41757,7 @@
    "omschrijving_projecttype": "Melding omgevingsproject",
    "datum_indiening": "2018-11-30",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "xrpFfWnOR8C8kIIssUUJkQ",
@@ -41778,7 +41778,7 @@
    "omschrijving_projecttype": "Melding omgevingsproject",
    "datum_indiening": "2019-07-15",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "NvsQaINIRr2KtofIwxDcSQ",
@@ -41799,7 +41799,7 @@
    "omschrijving_projecttype": "Melding omgevingsproject",
    "datum_indiening": "2019-07-25",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "VFfKnLcrQqej4_yhd2GwOQ",
@@ -41820,7 +41820,7 @@
    "omschrijving_projecttype": "Melding omgevingsproject",
    "datum_indiening": "2019-07-26",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "ntzplUY9QTmesZNbNLSt7Q",
@@ -41841,7 +41841,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2019-09-23",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "57R4DGSlT1qfZztQKQLxiA",
@@ -41862,7 +41862,7 @@
    "omschrijving_projecttype": "Melding omgevingsproject",
    "datum_indiening": "2019-09-18",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "LW_5sXL4TCCa7_eMKdBuwQ",
@@ -41883,7 +41883,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2019-11-22",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "6R5UzQsOT8msec_3F6mJsQ",
@@ -41904,7 +41904,7 @@
    "omschrijving_projecttype": "Melding omgevingsproject",
    "datum_indiening": "2019-12-11",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "AcZS1dm6RZ2bZcrxu3PKCA",
@@ -41925,7 +41925,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2019-12-13",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "zXIZXAddRSSOARNonNMcmQ",
@@ -41946,7 +41946,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2020-01-10",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "SFUqoqT7QO2s0KA-CYFw9w",
@@ -41967,7 +41967,7 @@
    "omschrijving_projecttype": "Melding omgevingsproject",
    "datum_indiening": "2020-02-12",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "C8KlxItdSNeNf_0taI8BPQ",
@@ -41988,7 +41988,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2020-09-30",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "jUSz2zpdTLKxkzH4sx1Azg",
@@ -42009,7 +42009,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2021-04-15",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "gzPDnSBISdeHpkzQ71D5UQ",
@@ -42030,7 +42030,7 @@
    "omschrijving_projecttype": "Melding omgevingsproject",
    "datum_indiening": "2021-04-23",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "xUnPq1BsSSaFvSYSLNzvhw",
@@ -42051,7 +42051,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2021-09-28",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "QvkrzGAVSKujdbw-bmcBEg",
@@ -42072,7 +42072,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2022-02-26",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "Xck6RG8hTWmlVPdLs_kRxA",
@@ -42093,7 +42093,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2022-06-25",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "HRNgTR_5SOKEaebGIbIRuQ",
@@ -42114,7 +42114,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2023-09-13",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "yAO-UOn6RAa1aLEF12l6Fw",
@@ -42135,7 +42135,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2025-11-27",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "EmxYIC--Rm25ZimxW4D7og",
@@ -42156,7 +42156,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2023-12-06",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "p1-LFFQBSJe3B3yKu84AQw",
@@ -42177,7 +42177,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2024-01-09",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "FBzmBxCpT867Byr8tEImRA",
@@ -42198,7 +42198,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2024-06-07",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "qOKKq9vWQomX9rs9X55R6g",
@@ -42219,7 +42219,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2024-05-30",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "a8JZwydRQzqm40gnlPq0PA",
@@ -42240,7 +42240,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2025-05-03",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "BuHwl3LfT724pmOUXAJlcw",
@@ -42261,7 +42261,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2024-11-11",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "3--uZxLVRQa_T7YBYnMpzQ",
@@ -42282,7 +42282,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2025-01-17",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "n3R6J2ElQq6IXEGRdW4kSw",
@@ -42303,7 +42303,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2025-02-07",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "2FtLZjYqTNKO_vmwBO6wUg",
@@ -42324,7 +42324,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2025-02-12",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "Llb7rBR3QLqLeCJVuiYT6g",
@@ -42345,7 +42345,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2025-09-17",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "IA-h1BjfSlWhIkUa1ZvTFQ",
@@ -42366,7 +42366,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2025-11-26",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "7541SSQcSHGmXwsRYG3KjQ",
@@ -42387,7 +42387,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2025-09-29",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "ATjAehj2R6WHaTAdn0bQhA",
@@ -42408,7 +42408,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-09",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "LhrQNwJsSvSQbqWHgtHkYQ",
@@ -42429,7 +42429,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-10",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "ftsiuRvwTUe3sC1p7G-8MQ",
@@ -42450,7 +42450,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2025-11-21",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "n96yBiPDTma2qTN4I3s1_w",
@@ -42471,7 +42471,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-16",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "8jsp2A0NRme1Ne3xgMRGnA",
@@ -42492,7 +42492,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-02-17",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "e48QuoXdQ8S9u5iZxLNgsg",
@@ -42513,7 +42513,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2025-12-29",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "H2x6aEGkQyi_9DdfthzOlQ",
@@ -42534,7 +42534,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-02-25",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "pZJHv4fZRhuP78vRVSy22A",
@@ -42576,7 +42576,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-26",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "F-OBqJBNQ6-x2g7qauLE6g",
@@ -42597,7 +42597,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-22",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "tsjx6qdTRWK2HXRrUHLHJQ",
@@ -42618,7 +42618,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-02-16",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "KtjHnJjzT-mWbIRzMAxEPw",
@@ -42639,7 +42639,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-04-10",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "W0xe-sA2TcuuTYDxHeKKvA",
@@ -42660,7 +42660,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-03-16",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "XT7KJmEvRQ6mCjLS3TZvmg",
@@ -42681,7 +42681,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-06-17",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "epcNe-54QHG-9hmZ6m5JQQ",
@@ -42702,7 +42702,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-03-27",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "2jNB7GavQnKo3D3BadGKHg",
@@ -42723,7 +42723,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-06-03",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "JTFhA8h6RTuAKno2IbcqqQ",
@@ -42748,7 +42748,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-06-24",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "llV5_kERSze19yPoDxXChA",
@@ -42769,7 +42769,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-11",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "Eip07YMCTQODvjUp5jPLaw",
@@ -42790,7 +42790,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-23",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "rR4g-mJ3TPKFJRaWGmP_Gw",
@@ -42832,7 +42832,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-04",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Departement Omgeving",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "LlIL5SXsQd-Q1v5AmjSCJw",
@@ -42857,7 +42857,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-06",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "bi1ycWgDT_un_gq2dfFVtg",
@@ -42878,7 +42878,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-06-07",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "bRFeiOrBTaG4P2dsZR8Iog",
@@ -42899,7 +42899,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-05-06",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "9gTJkX8QSDymtrPtt0cOmQ",
@@ -42920,7 +42920,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-05-29",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "EWzjoOa6SNKU8Ots98lxpQ",
@@ -42941,7 +42941,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-05-09",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "7sxfNM6_QVOELujYnhhKvQ",
@@ -42962,7 +42962,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-05-12",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "T8r5eQaPQlaxqU9fbPq1Wg",
@@ -42983,7 +42983,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-05-28",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "tmvzj78MR6yXVyoR4lEmBw",
@@ -43004,7 +43004,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-06-25",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "jQ7i5w8-Rmy22B0NyZONLw",
@@ -43025,7 +43025,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-27",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "k747NFSHS0y5TLXwhFq8xQ",
@@ -43046,7 +43046,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-03",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "-ezn8o_YQASWGm2NUkU90A",
@@ -43067,7 +43067,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-01",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "GH8fAV5RRYK3gMYRnVd6uQ",
@@ -43101,7 +43101,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026068095/inhoud-aanvraag"
   },
   {
-   "id": 1007558,
+   "id": 1007559,
    "projectnummer": "2026069258",
    "project_type_code": "OMV2017_BIJST_MILV_EXPL",
    "handeling_omschrijving": null,
@@ -43109,7 +43109,7 @@
    "omschrijving_projecttype": "Verzoek tot bijstelling van de voorwaarden door exploitant of vergunninghouder",
    "datum_indiening": "2026-07-10",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "0YdatYrcTceBiiwUxVbW8w",
@@ -43122,7 +43122,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026069258/inhoud-aanvraag"
   },
   {
-   "id": 1008247,
+   "id": 1008248,
    "projectnummer": "2026070309",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bomen vellen die geen deel uitmaken van een bos en/of bodemreliëf wijzigen; Bouwen of herbouwen; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Verwijderen van vrijstaande bijgebouwen, niet-overdekte lage constructies of andere beperkte handelingen; Verwijderen van vrijstaande gebouwen",
@@ -43130,7 +43130,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-11",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "i5myHtjwTsmbFjWXD1EsUA",
@@ -43143,7 +43143,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026070309/inhoud-aanvraag"
   },
   {
-   "id": 1009473,
+   "id": 1009474,
    "projectnummer": "2026072153",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Verwijderen van vrijstaande gebouwen",
@@ -43151,7 +43151,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-21",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "C3sG4Bo8QISKkU9GbOE83g",
@@ -43164,7 +43164,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026072153/inhoud-aanvraag"
   },
   {
-   "id": 1009497,
+   "id": 1009498,
    "projectnummer": "2026072181",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -43172,7 +43172,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-29",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "KekQzciFRVKiWvEER3a0sw",
@@ -43185,7 +43185,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026072181/inhoud-aanvraag"
   },
   {
-   "id": 1009771,
+   "id": 1009772,
    "projectnummer": "2026072575",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43193,7 +43193,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-28",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "V9Pi7gz_QcKgDsQlGfVhFg",
@@ -43206,7 +43206,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026072575/inhoud-aanvraag"
   },
   {
-   "id": 1010798,
+   "id": 1010799,
    "projectnummer": "2026073992",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Het reliëf van de bodem aanmerkelijk wijzigen; Nieuwbouw of aanleggen; Verbouwen en/of uitbreiden van bijgebouwen en niet overdekte lage constructies; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden; Verbouwen / Wijzigen Infrastructuur",
@@ -43214,7 +43214,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-10",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "vgDdCPkWSLilC8o0R5VZDA",
@@ -43227,7 +43227,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026073992/inhoud-aanvraag"
   },
   {
-   "id": 1012436,
+   "id": 1012437,
    "projectnummer": "2026076384",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden van bijgebouwen, niet-overdekte lage constructies of wijzigen van andere beperkte handelingen; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43235,7 +43235,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-06-30",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "JZR7DvsFQ-eD88pAGgPkgw",
@@ -43248,7 +43248,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026076384/inhoud-aanvraag"
   },
   {
-   "id": 1013357,
+   "id": 1013358,
    "projectnummer": "2026077668",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43256,7 +43256,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-02",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "cHuiKgegQyupdcpQvfHACQ",
@@ -43273,7 +43273,7 @@
    "oo_url": "https://www.overijse.be/openbaar-onderzoek-terlindenlaan"
   },
   {
-   "id": 1013592,
+   "id": 1013593,
    "projectnummer": "2026078084",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43281,7 +43281,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-02",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "dGGyT9BdQpe6jnA0glBwKQ",
@@ -43294,7 +43294,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026078084/inhoud-aanvraag"
   },
   {
-   "id": 1013701,
+   "id": 1013702,
    "projectnummer": "2026078242",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Hoogstammige bomen vellen die geen deel uitmaken van een bos; Nieuwbouw van bijgebouwen en niet overdekte lage constructie",
@@ -43302,7 +43302,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-15",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "zwBLculVSDiWG3KIXsaI8g",
@@ -43319,7 +43319,7 @@
    "oo_url": "https://www.overijse.be/openbaar-onderzoek-kastanjedreef-73"
   },
   {
-   "id": 1013720,
+   "id": 1013721,
    "projectnummer": "2026078274",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43327,7 +43327,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-14",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "tkagoozATHWbtl1JuyzRxA",
@@ -43361,7 +43361,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026081002/inhoud-aanvraag"
   },
   {
-   "id": 1015629,
+   "id": 1015630,
    "projectnummer": "2026081078",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Het reliëf van de bodem aanmerkelijk wijzigen; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -43369,7 +43369,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-10",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "Up-e98wnTBqIBvHMD0MfcA",
@@ -43382,7 +43382,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026081078/inhoud-aanvraag"
   },
   {
-   "id": 1016048,
+   "id": 1016049,
    "projectnummer": "2026081659",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden van bijgebouwen en niet overdekte lage constructies; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43390,7 +43390,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-22",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "V3tgPQ6ITXy-jhGwLjZiHA",
@@ -43403,7 +43403,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026081659/inhoud-aanvraag"
   },
   {
-   "id": 1016402,
+   "id": 1016403,
    "projectnummer": "2026082185",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -43411,7 +43411,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-11",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "fkko2mSoSAql8Z4-s2RGhw",
@@ -43424,7 +43424,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026082185/inhoud-aanvraag"
   },
   {
-   "id": 1017719,
+   "id": 1017720,
    "projectnummer": "2026084125",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -43432,7 +43432,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-30",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "XC-w8Oi4RZqIFaFiimn6lQ",
@@ -43445,7 +43445,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026084125/inhoud-aanvraag"
   },
   {
-   "id": 1017819,
+   "id": 1017820,
    "projectnummer": "2026084281",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Slopen van niet vrijstaande gebouwen of constructies; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43453,7 +43453,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-09",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "mDABAuK4QXWEfFizpt_q7w",
@@ -43487,7 +43487,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026084314/inhoud-aanvraag"
   },
   {
-   "id": 1018154,
+   "id": 1018155,
    "projectnummer": "2026084723",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -43495,7 +43495,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-30",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "HNaAtzrCRSm0Me5GoqQPiQ",
@@ -43508,7 +43508,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026084723/inhoud-aanvraag"
   },
   {
-   "id": 1018205,
+   "id": 1018206,
    "projectnummer": "2026084794",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Het reliëf van de bodem aanmerkelijk wijzigen; Verbouwen en/of uitbreiden met functiewijziging en met wijziging van aantal woongelegenheden; Verbouwen / Wijzigen Infrastructuur",
@@ -43516,7 +43516,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-31",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "CGQyFc9TRqaJqlpA6BOKRw",
@@ -43529,7 +43529,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026084794/inhoud-aanvraag"
   },
   {
-   "id": 1018410,
+   "id": 1018411,
    "projectnummer": "2026085079",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43537,7 +43537,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-02",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "pltmCUzNTcmBWxdYvfa0Ig",
@@ -43550,7 +43550,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026085079/inhoud-aanvraag"
   },
   {
-   "id": 1018509,
+   "id": 1018510,
    "projectnummer": "2026085207",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -43558,7 +43558,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-10",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "LHj45TZdRVugyzuGrBe2uA",
@@ -43571,7 +43571,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026085207/inhoud-aanvraag"
   },
   {
-   "id": 1019745,
+   "id": 1019746,
    "projectnummer": "2026086875",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43579,7 +43579,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-17",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "SbOlrDJnT7q_KzDDuYs6sQ",
@@ -43592,7 +43592,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026086875/inhoud-aanvraag"
   },
   {
-   "id": 1020012,
+   "id": 1020013,
    "projectnummer": "2026087312",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -43600,7 +43600,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-29",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "oJSFul8MS8KXY4CHDyqoUg",
@@ -43613,7 +43613,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026087312/inhoud-aanvraag"
   },
   {
-   "id": 1020333,
+   "id": 1020334,
    "projectnummer": "2026087792",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -43621,7 +43621,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-16",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "J-zO_DbkSpGR1g_JHtft9w",
@@ -43634,7 +43634,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026087792/inhoud-aanvraag"
   },
   {
-   "id": 1020903,
+   "id": 1020904,
    "projectnummer": "2026088604",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen / Wijzigen Infrastructuur",
@@ -43642,7 +43642,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-07-16",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "0AEGnvh1TRapqFvmVIQn2g",
@@ -43655,7 +43655,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026088604/inhoud-aanvraag"
   },
   {
-   "id": 1021261,
+   "id": 1021262,
    "projectnummer": "2026089139",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -43663,7 +43663,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-02",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "7aolSuYpRoGQ65DOIBkFLw",
@@ -43676,7 +43676,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026089139/inhoud-aanvraag"
   },
   {
-   "id": 1021755,
+   "id": 1021756,
    "projectnummer": "2026089992",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Gevel-, dak-, instandhoudings- en renovatiewerken binnen een gebouw, zonder volume- of oppervlaktewijziging; Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43684,7 +43684,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-19",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "x7umjAvkSEW8yZtYyTxKTw",
@@ -43697,7 +43697,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026089992/inhoud-aanvraag"
   },
   {
-   "id": 1021861,
+   "id": 1021862,
    "projectnummer": "2026090186",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Aanleggen van recreatieve terreinen",
@@ -43705,7 +43705,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-05",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "D3TncpWKREq3f7hSd6Bg4w",
@@ -43718,7 +43718,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026090186/inhoud-aanvraag"
   },
   {
-   "id": 1022364,
+   "id": 1022365,
    "projectnummer": "2026091051",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43726,7 +43726,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-17",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "QHdG7QmhTVWZisP73dNzsw",
@@ -43760,7 +43760,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026091937/inhoud-aanvraag"
   },
   {
-   "id": 1024075,
+   "id": 1024076,
    "projectnummer": "2026094237",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43768,7 +43768,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-17",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "0UN6ezD5QDO0bER5C35tJw",
@@ -43785,7 +43785,7 @@
    "oo_url": "https://huldenberg.consultatieomgeving.net/burger/nl/openbare-onderzoeken/3499fdeb-c084-437d-add7-9c93c8f4e34f"
   },
   {
-   "id": 1024154,
+   "id": 1024155,
    "projectnummer": "2026094375",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Starten van een ondergeschikte wooneenheid; Verbouwen en/of uitbreiden van bijgebouwen, niet-overdekte lage constructies of wijzigen van andere beperkte handelingen; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden; Verwijderen van vrijstaande bijgebouwen, niet-overdekte lage constructies of andere beperkte handelingen",
@@ -43793,7 +43793,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-14",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "aBQ18p_vTpCZ89O11NCOmQ",
@@ -43806,7 +43806,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026094375/inhoud-aanvraag"
   },
   {
-   "id": 1024169,
+   "id": 1024170,
    "projectnummer": "2026094407",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw of aanleggen",
@@ -43814,7 +43814,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-10",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "ogEXTlHFQmSTLR5umP0L6g",
@@ -43827,7 +43827,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026094407/inhoud-aanvraag"
   },
   {
-   "id": 1024196,
+   "id": 1024197,
    "projectnummer": "2026094450",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Nieuwbouw of aanleggen",
@@ -43835,7 +43835,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-12",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "nC08Pl8ORFqDAahc27mQAA",
@@ -43852,7 +43852,7 @@
    "oo_url": "https://www.overijse.be/openbaar-onderzoek-reebokweg-14"
   },
   {
-   "id": 1024422,
+   "id": 1024423,
    "projectnummer": "2026094878",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Slopen van niet vrijstaande gebouwen of constructies; Verwijderen van vrijstaande bijgebouwen, niet-overdekte lage constructies of andere beperkte handelingen",
@@ -43860,7 +43860,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-01",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "YNaGM2gSQ_iu42UiPDt6ow",
@@ -43873,7 +43873,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026094878/inhoud-aanvraag"
   },
   {
-   "id": 1024441,
+   "id": 1024442,
    "projectnummer": "2026094903",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43881,7 +43881,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-10",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "DfaRJiaXQlyAdnoReISctw",
@@ -43894,7 +43894,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026094903/inhoud-aanvraag"
   },
   {
-   "id": 1024723,
+   "id": 1024724,
    "projectnummer": "2026095343",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43902,7 +43902,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-20",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "XYMKjHp3ReqxnpSLPJUq_w",
@@ -43915,7 +43915,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026095343/inhoud-aanvraag"
   },
   {
-   "id": 1024831,
+   "id": 1024832,
    "projectnummer": "2026095491",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43923,7 +43923,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-27",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "nHPe9T-wTiqifThMVxshLw",
@@ -43936,7 +43936,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026095491/inhoud-aanvraag"
   },
   {
-   "id": 1024991,
+   "id": 1024992,
    "projectnummer": "2026095809",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -43944,7 +43944,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-12",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "79JoeIKKSRiZDWkFFLrdvA",
@@ -43957,7 +43957,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026095809/inhoud-aanvraag"
   },
   {
-   "id": 1025028,
+   "id": 1025029,
    "projectnummer": "2026095861",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Slopen van niet vrijstaande gebouwen of constructies",
@@ -43965,7 +43965,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-01",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "qqjBhD58TSeEMh-Au7E-YQ",
@@ -43978,7 +43978,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026095861/inhoud-aanvraag"
   },
   {
-   "id": 1026436,
+   "id": 1026437,
    "projectnummer": "2026098297",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen / Wijzigen Infrastructuur",
@@ -43986,7 +43986,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-29",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "AENwI-rfRPaZfNZjyqVTlg",
@@ -43999,7 +43999,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026098297/inhoud-aanvraag"
   },
   {
-   "id": 1026719,
+   "id": 1026720,
    "projectnummer": "2026098724",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Het reliëf van de bodem aanmerkelijk wijzigen; Hoogstammige bomen vellen die geen deel uitmaken van een bos; Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Slopen of verwijderen van een complex",
@@ -44007,7 +44007,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-13",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "EwSp0ayzRIm7pVmf9ejUYw",
@@ -44020,7 +44020,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026098724/inhoud-aanvraag"
   },
   {
-   "id": 1026847,
+   "id": 1026848,
    "projectnummer": "2026098937",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Functiewijziging zonder verbouwingswerken",
@@ -44028,7 +44028,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-10",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "jxfDkpgvRA-U2Ol_KKEj2g",
@@ -44041,7 +44041,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026098937/inhoud-aanvraag"
   },
   {
-   "id": 1027352,
+   "id": 1027354,
    "projectnummer": "2026099862",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Het reliëf van de bodem aanmerkelijk wijzigen; Nieuwbouw of aanleggen; Ontbossen",
@@ -44049,7 +44049,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-06",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "t6nmlQCbT3eprhGTx_K9Yg",
@@ -44062,7 +44062,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026099862/inhoud-aanvraag"
   },
   {
-   "id": 1027390,
+   "id": 1027392,
    "projectnummer": "2026099933",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Het reliëf van de bodem aanmerkelijk wijzigen; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Slopen van niet vrijstaande gebouwen of constructies; Verwijderen van vrijstaande bijgebouwen, niet-overdekte lage constructies of andere beperkte handelingen; Verwijderen van vrijstaande gebouwen",
@@ -44070,7 +44070,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-26",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "bkr7cOunTImk7MNYgQ1Kxg",
@@ -44083,7 +44083,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026099933/inhoud-aanvraag"
   },
   {
-   "id": 1027701,
+   "id": 1027703,
    "projectnummer": "2026100394",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -44091,7 +44091,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-25",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "Bb_dsWxdRuKLouW5x_XXDQ",
@@ -44104,7 +44104,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026100394/inhoud-aanvraag"
   },
   {
-   "id": 1028380,
+   "id": 1028382,
    "projectnummer": "2026101475",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -44112,7 +44112,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-28",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "hV5hhoyHSKOyTsKaAM_gog",
@@ -44125,7 +44125,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026101475/inhoud-aanvraag"
   },
   {
-   "id": 1028448,
+   "id": 1028450,
    "projectnummer": "2026101586",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -44133,7 +44133,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-02",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "cxtkNI1cRFWfxWEVJuyY2w",
@@ -44146,7 +44146,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026101586/inhoud-aanvraag"
   },
   {
-   "id": 1028622,
+   "id": 1028624,
    "projectnummer": "2026101839",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie",
@@ -44154,7 +44154,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-03",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "kjHSrhrFSKarrEVJ_HFuQg",
@@ -44167,7 +44167,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026101839/inhoud-aanvraag"
   },
   {
-   "id": 1029022,
+   "id": 1029024,
    "projectnummer": "2026102498",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bomen vellen die geen deel uitmaken van een bos en/of bodemreliëf wijzigen",
@@ -44175,7 +44175,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-31",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "MCv0XZbASJmTpm8G47vldQ",
@@ -44188,7 +44188,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026102498/inhoud-aanvraag"
   },
   {
-   "id": 1029187,
+   "id": 1029189,
    "projectnummer": "2026102734",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Verwijderen van vrijstaande gebouwen",
@@ -44196,7 +44196,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-09-09",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "UMA1Qe-tT7Gotqu_Rk0IAA",
@@ -44209,7 +44209,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026102734/inhoud-aanvraag"
   },
   {
-   "id": 1029233,
+   "id": 1029235,
    "projectnummer": "2026102804",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Verbouwen en/of uitbreiden van bijgebouwen, niet-overdekte lage constructies of wijzigen van andere beperkte handelingen",
@@ -44217,7 +44217,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-08-31",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "oKeQN0jAQGSLf-5xWbSRYQ",
@@ -44230,7 +44230,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026102804/inhoud-aanvraag"
   },
   {
-   "id": 1029356,
+   "id": 1029358,
    "projectnummer": "2026102994",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Verbouwen en/of uitbreiden met functiewijziging en met wijziging van aantal woongelegenheden",
@@ -44238,7 +44238,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-09",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "nKFugkhoQc6WEshEhgbo-A",
@@ -44255,7 +44255,7 @@
    "oo_url": "https://hoeilaart.consultatieomgeving.net/burger/nl/openbare-onderzoeken/60f8cbc8-83a1-4e5f-afd8-df3ca87416d6"
   },
   {
-   "id": 1029597,
+   "id": 1029599,
    "projectnummer": "2026103365",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -44263,7 +44263,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-03",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "LrzUKY86Q9CJDIVHwr_x3A",
@@ -44276,7 +44276,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026103365/inhoud-aanvraag"
   },
   {
-   "id": 1029655,
+   "id": 1029657,
    "projectnummer": "2026103455",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Gevel-, dak-, instandhoudings- en renovatiewerken binnen een gebouw, zonder volume- of oppervlaktewijziging; Slopen van niet vrijstaande gebouwen of constructies; Verbouwen en/of uitbreiden zonder functiewijziging en met wijzigen van aantal woongelegenheden",
@@ -44284,7 +44284,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-16",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "pTkg-2pdREWtSozI7JqYcw",
@@ -44297,7 +44297,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026103455/inhoud-aanvraag"
   },
   {
-   "id": 1029670,
+   "id": 1029672,
    "projectnummer": "2026103485",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Slopen van niet vrijstaande gebouwen of constructies; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -44305,7 +44305,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-02",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "GZRv8kkEQtmmcCD1HhT2qg",
@@ -44318,7 +44318,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026103485/inhoud-aanvraag"
   },
   {
-   "id": 1029716,
+   "id": 1029718,
    "projectnummer": "2026103559",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -44326,7 +44326,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-13",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "a50BQ3cfQL2kx13DFndwZg",
@@ -44339,7 +44339,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026103559/inhoud-aanvraag"
   },
   {
-   "id": 1029882,
+   "id": 1029884,
    "projectnummer": "2026103850",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en met wijziging van het aantal woongelegenheden",
@@ -44347,7 +44347,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-22",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "2mkfcjYfSm2vRVXp0NbB4Q",
@@ -44360,7 +44360,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026103850/inhoud-aanvraag"
   },
   {
-   "id": 1029912,
+   "id": 1029914,
    "projectnummer": "2026103882",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Het reliëf van de bodem aanmerkelijk wijzigen",
@@ -44368,7 +44368,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-03",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "ca3Ckp_8SR-dlHUPrzVHhQ",
@@ -44381,7 +44381,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026103882/inhoud-aanvraag"
   },
   {
-   "id": 1029961,
+   "id": 1029963,
    "projectnummer": "2026103943",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Het reliëf van de bodem aanmerkelijk wijzigen; Nieuwbouw of aanleggen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie",
@@ -44389,7 +44389,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-15",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "tyibcnqvTASnE6ZmjcnMog",
@@ -44402,7 +44402,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026103943/inhoud-aanvraag"
   },
   {
-   "id": 1029968,
+   "id": 1029970,
    "projectnummer": "2026103953",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -44410,7 +44410,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-29",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "K3VoxpFQRnmGgmOikw-OaQ",
@@ -44423,7 +44423,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026103953/inhoud-aanvraag"
   },
   {
-   "id": 1030615,
+   "id": 1030618,
    "projectnummer": "2026105068",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Hoogstammige bomen vellen die geen deel uitmaken van een bos",
@@ -44431,7 +44431,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-09-11",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "REGBuOt_QLijaxi9k7srCw",
@@ -44444,7 +44444,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026105068/inhoud-aanvraag"
   },
   {
-   "id": 1030747,
+   "id": 1030750,
    "projectnummer": "2026105294",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bomen vellen die geen deel uitmaken van een bos en/of bodemreliëf wijzigen; Bouwen of herbouwen; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -44452,7 +44452,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-10",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "knPGfAkmRa6Zcae7v3LobQ",
@@ -44469,7 +44469,7 @@
    "oo_url": "https://www.tervuren.be/bekendmaking-openbaa"
   },
   {
-   "id": 1030813,
+   "id": 1030816,
    "projectnummer": "2026105434",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Het reliëf van de bodem aanmerkelijk wijzigen; Nieuwbouw of aanleggen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Slopen van niet vrijstaande gebouwen of constructies; Verbouwen en/of uitbreiden met functiewijziging en met wijziging van aantal woongelegenheden; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -44477,7 +44477,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-30",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "L6lnVUqVTaiiEGO4h-bi2w",
@@ -44490,7 +44490,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026105434/inhoud-aanvraag"
   },
   {
-   "id": 1030822,
+   "id": 1030825,
    "projectnummer": "2026105467",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie",
@@ -44498,7 +44498,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-09",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "d59nwTkRQZu8BLQs2zm9Mw",
@@ -44511,7 +44511,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026105467/inhoud-aanvraag"
   },
   {
-   "id": 1030849,
+   "id": 1030852,
    "projectnummer": "2026105515",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Verbouwen en/of uitbreiden met functiewijziging, maar zonder wijziging van het aantal woongelegenheden",
@@ -44519,7 +44519,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-10",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "hFvXpe-JRymbNaqhWZ6F7A",
@@ -44532,7 +44532,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026105515/inhoud-aanvraag"
   },
   {
-   "id": 1031046,
+   "id": 1031049,
    "projectnummer": "2026105872",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen / Wijzigen Infrastructuur",
@@ -44540,7 +44540,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-25",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "jgOvVr1aTG2kXbe1n1shaA",
@@ -44553,7 +44553,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026105872/inhoud-aanvraag"
   },
   {
-   "id": 1031073,
+   "id": 1031076,
    "projectnummer": "2026105916",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -44561,7 +44561,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-15",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "d04rXTCuSvGODYFRt4kyRg",
@@ -44574,7 +44574,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026105916/inhoud-aanvraag"
   },
   {
-   "id": 1031080,
+   "id": 1031083,
    "projectnummer": "2026105930",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen / Wijzigen Infrastructuur",
@@ -44582,7 +44582,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-25",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "Sv6b9RKDSDqBNunh2WmFGA",
@@ -44595,7 +44595,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026105930/inhoud-aanvraag"
   },
   {
-   "id": 1031124,
+   "id": 1031127,
    "projectnummer": "2026106000",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -44603,7 +44603,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-24",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "Ni3TzVgZSNeEk9yjYBdotg",
@@ -44616,7 +44616,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026106000/inhoud-aanvraag"
   },
   {
-   "id": 1031188,
+   "id": 1031191,
    "projectnummer": "2026106099",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Verwijderen van vrijstaande gebouwen",
@@ -44624,7 +44624,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-09-19",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "L3yFH4vzSg22xyInj-P7uQ",
@@ -44637,7 +44637,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026106099/inhoud-aanvraag"
   },
   {
-   "id": 1031512,
+   "id": 1031515,
    "projectnummer": "2026106610",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Handelingen in of aan een gebouw, zonder volume- of oppervlaktewijziging",
@@ -44645,7 +44645,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-04",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "raJbkM2-TQu0UgInakePZg",
@@ -44658,7 +44658,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026106610/inhoud-aanvraag"
   },
   {
-   "id": 1031686,
+   "id": 1031689,
    "projectnummer": "2026106869",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Verbouwen / Wijzigen Infrastructuur",
@@ -44666,7 +44666,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-14",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "j4XP-AqvSUm7V95pErV4XQ",
@@ -44679,7 +44679,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026106869/inhoud-aanvraag"
   },
   {
-   "id": 1031760,
+   "id": 1031763,
    "projectnummer": "2026106977",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Het reliëf van de bodem aanmerkelijk wijzigen; Nieuwbouw of aanleggen; Nieuwe publiciteitsinrichting (met inbegrip van vernieuwen van een bestaande vergunning)",
@@ -44687,7 +44687,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-23",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "bm8fGsOmT9WV0iffk_mjSQ",
@@ -44704,7 +44704,7 @@
    "oo_url": "https://www.overijse.be/openbaar-onderzoek-den-horick-zn"
   },
   {
-   "id": 1031766,
+   "id": 1031769,
    "projectnummer": "2026106985",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -44712,7 +44712,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-22",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "YT2Flv1xQimkogDicXxLzA",
@@ -44725,7 +44725,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026106985/inhoud-aanvraag"
   },
   {
-   "id": 1032001,
+   "id": 1032004,
    "projectnummer": "2026107375",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Hoogstammige bomen vellen die geen deel uitmaken van een bos",
@@ -44733,7 +44733,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-11",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "NTZiZUKrREGmDThLw3zZ7A",
@@ -44746,7 +44746,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026107375/inhoud-aanvraag"
   },
   {
-   "id": 1032070,
+   "id": 1032073,
    "projectnummer": "2026107473",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -44754,7 +44754,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-13",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "4-sI2IuRRb-R6-m97LTOSg",
@@ -44767,7 +44767,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026107473/inhoud-aanvraag"
   },
   {
-   "id": 1032081,
+   "id": 1032084,
    "projectnummer": "2026107485",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -44775,7 +44775,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-17",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "L9s635dzQNu53zOo1blNrw",
@@ -44788,7 +44788,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026107485/inhoud-aanvraag"
   },
   {
-   "id": 1032500,
+   "id": 1032503,
    "projectnummer": "2026108176",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Het reliëf van de bodem aanmerkelijk wijzigen; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Verbouwen en/of uitbreiden van bijgebouwen, niet-overdekte lage constructies of wijzigen van andere beperkte handelingen; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -44796,7 +44796,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-18",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "AOrRRxeRS5mX895KG-F6Mw",
@@ -44809,7 +44809,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026108176/inhoud-aanvraag"
   },
   {
-   "id": 1032652,
+   "id": 1032655,
    "projectnummer": "2026108455",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Hoogstammige bomen vellen die geen deel uitmaken van een bos; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -44817,7 +44817,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-21",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "saDBrbzdTV62KOWE4xG4bA",
@@ -44830,7 +44830,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026108455/inhoud-aanvraag"
   },
   {
-   "id": 1032733,
+   "id": 1032736,
    "projectnummer": "2026108579",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -44838,7 +44838,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-20",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "gO6bU5SHRDKlaf5hzEAlIQ",
@@ -44851,7 +44851,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026108579/inhoud-aanvraag"
   },
   {
-   "id": 1033022,
+   "id": 1033025,
    "projectnummer": "2026109063",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden met functiewijziging, maar zonder wijziging van het aantal woongelegenheden",
@@ -44859,7 +44859,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-02",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "A1XozyHiTv6XvUxgwSEyoQ",
@@ -44872,7 +44872,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026109063/inhoud-aanvraag"
   },
   {
-   "id": 1033038,
+   "id": 1033041,
    "projectnummer": "2026109099",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Nieuwbouw of aanleggen",
@@ -44880,7 +44880,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-22",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "z8Q2ZLc6RSqltOqmFlzgMQ",
@@ -44893,7 +44893,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026109099/inhoud-aanvraag"
   },
   {
-   "id": 1033431,
+   "id": 1033434,
    "projectnummer": "2026109799",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -44901,7 +44901,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-24",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "7GjErzinTqS1YHbfQwruJQ",
@@ -44914,7 +44914,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026109799/inhoud-aanvraag"
   },
   {
-   "id": 1033944,
+   "id": 1033947,
    "projectnummer": "2026110798",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden van bijgebouwen, niet-overdekte lage constructies of wijzigen van andere beperkte handelingen",
@@ -44922,7 +44922,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-22",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "D7lqa_gaRHeLbdJqvc0rMA",
@@ -44935,7 +44935,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026110798/inhoud-aanvraag"
   },
   {
-   "id": 1034610,
+   "id": 1034613,
    "projectnummer": "2026111934",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en met wijziging van het aantal woongelegenheden",
@@ -44943,7 +44943,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-12",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "IdSykeaaS1i5SWvSWTD9vA",
@@ -44956,7 +44956,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026111934/inhoud-aanvraag"
   },
   {
-   "id": 1034988,
+   "id": 1034991,
    "projectnummer": "2026112512",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -44964,7 +44964,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-30",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "khq8C6YvT_-5ZFpo5nxUwQ",
@@ -44977,7 +44977,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026112512/inhoud-aanvraag"
   },
   {
-   "id": 1035319,
+   "id": 1035322,
    "projectnummer": "2026113109",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Hoogstammige bomen vellen die geen deel uitmaken van een bos; Slopen van niet vrijstaande gebouwen of constructies",
@@ -44985,7 +44985,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-01",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "KHjGvsOIRp-ZDRVfqZGCZg",
@@ -44998,7 +44998,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026113109/inhoud-aanvraag"
   },
   {
-   "id": 1035347,
+   "id": 1035350,
    "projectnummer": "2026113168",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -45006,7 +45006,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-25",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "kivJz2agThyY81xD9_fNGw",
@@ -45019,7 +45019,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026113168/inhoud-aanvraag"
   },
   {
-   "id": 1035565,
+   "id": 1035568,
    "projectnummer": "2026113619",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Gevel-, dak-, instandhoudings- en renovatiewerken binnen een gebouw, zonder volume- of oppervlaktewijziging; Verbouwen en/of uitbreiden van bijgebouwen en niet overdekte lage constructies",
@@ -45027,7 +45027,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-29",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "uLWsNIbrSqy7xVhpgkALeA",
@@ -45040,7 +45040,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026113619/inhoud-aanvraag"
   },
   {
-   "id": 1035641,
+   "id": 1035644,
    "projectnummer": "2026113742",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Hoogstammige bomen vellen die geen deel uitmaken van een bos; Slopen van niet vrijstaande gebouwen of constructies",
@@ -45048,7 +45048,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-01",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "McAAOgLrTUWCndvqo-oNqQ",
@@ -45061,7 +45061,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026113742/inhoud-aanvraag"
   },
   {
-   "id": 1035723,
+   "id": 1035726,
    "projectnummer": "2026113879",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bomen vellen die geen deel uitmaken van een bos en/of bodemreliëf wijzigen; Bouwen of herbouwen; Verwijderen van vrijstaande gebouwen",
@@ -45069,7 +45069,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-21",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "FBoCqaLjR6WtQ3f-b10heQ",
@@ -45082,7 +45082,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026113879/inhoud-aanvraag"
   },
   {
-   "id": 1035849,
+   "id": 1035852,
    "projectnummer": "2026114115",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -45090,7 +45090,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-09-30",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "sfKfi48gRJ2n3tLcD7282w",
@@ -45103,7 +45103,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026114115/inhoud-aanvraag"
   },
   {
-   "id": 1035942,
+   "id": 1035945,
    "projectnummer": "2026114262",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -45111,7 +45111,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-12",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "8us1ISAOQpeFmkl-5XAlmA",
@@ -45124,7 +45124,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026114262/inhoud-aanvraag"
   },
   {
-   "id": 1036114,
+   "id": 1036117,
    "projectnummer": "2026114546",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Gevel-, dak-, instandhoudings- en renovatiewerken binnen een gebouw, zonder volume- of oppervlaktewijziging",
@@ -45132,7 +45132,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-08",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "GSrU9xUxTo6-waidhQwSGg",
@@ -45145,7 +45145,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026114546/inhoud-aanvraag"
   },
   {
-   "id": 1036387,
+   "id": 1036390,
    "projectnummer": "2026115005",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Een grond gebruiken, aanleggen of inrichten; Het reliëf van de bodem aanmerkelijk wijzigen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Slopen van niet vrijstaande gebouwen of constructies; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -45153,7 +45153,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-25",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "AWHIW6smQHOCNHweHmIijg",
@@ -45166,7 +45166,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026115005/inhoud-aanvraag"
   },
   {
-   "id": 1036405,
+   "id": 1036408,
    "projectnummer": "2026115040",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden met functiewijziging en met wijziging van aantal woongelegenheden",
@@ -45174,7 +45174,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-11",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "H61bxd3kQPOPld5CsfzPtw",
@@ -45187,7 +45187,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026115040/inhoud-aanvraag"
   },
   {
-   "id": 1036744,
+   "id": 1036747,
    "projectnummer": "2026115627",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Slopen van niet vrijstaande gebouwen of constructies",
@@ -45195,7 +45195,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-08",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "m_p-u7xYRqKYDctD6ZtsiQ",
@@ -45208,7 +45208,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026115627/inhoud-aanvraag"
   },
   {
-   "id": 1036782,
+   "id": 1036785,
    "projectnummer": "2026115695",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Functiewijziging zonder verbouwingswerken",
@@ -45216,7 +45216,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-02",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "YHZhmkDjTHe0HoOnLi1lIA",
@@ -45229,7 +45229,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026115695/inhoud-aanvraag"
   },
   {
-   "id": 1036786,
+   "id": 1036789,
    "projectnummer": "2026115700",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -45237,7 +45237,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-09",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "7H5YxVU0TGKb4C7WGzq0Nw",
@@ -45250,7 +45250,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026115700/inhoud-aanvraag"
   },
   {
-   "id": 1036805,
+   "id": 1036808,
    "projectnummer": "2026115723",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -45258,7 +45258,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-23",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "JSQ4dvIqTQCEXnkqVjtxqg",
@@ -45271,7 +45271,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026115723/inhoud-aanvraag"
   },
   {
-   "id": 1036883,
+   "id": 1036886,
    "projectnummer": "2026115843",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden met functiewijziging en met wijziging van aantal woongelegenheden",
@@ -45279,7 +45279,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-02",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "byzkmsrXTM6Vm4EmgnaoHw",
@@ -45292,7 +45292,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026115843/inhoud-aanvraag"
   },
   {
-   "id": 1036956,
+   "id": 1036959,
    "projectnummer": "2026115962",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -45300,7 +45300,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-02",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "rvuYf0nVTz-MspIKdlkp_Q",
@@ -45313,7 +45313,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026115962/inhoud-aanvraag"
   },
   {
-   "id": 1037031,
+   "id": 1037034,
    "projectnummer": "2026116093",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Het reliëf van de bodem aanmerkelijk wijzigen; Nieuwbouw of aanleggen",
@@ -45321,7 +45321,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-06",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "Q44iZAVcT5mlkOANi6i3BQ",
@@ -45334,7 +45334,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026116093/inhoud-aanvraag"
   },
   {
-   "id": 1038269,
+   "id": 1038273,
    "projectnummer": "2026118330",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -45342,7 +45342,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-26",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "9qVVCB0HSHCpZP-UFy8bdw",
@@ -45355,7 +45355,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026118330/inhoud-aanvraag"
   },
   {
-   "id": 1038490,
+   "id": 1038494,
    "projectnummer": "2026118726",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Het reliëf van de bodem aanmerkelijk wijzigen",
@@ -45363,7 +45363,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-09",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "1-I9d2a1S1e_BV0Mn5HtWw",
@@ -45376,7 +45376,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026118726/inhoud-aanvraag"
   },
   {
-   "id": 1038584,
+   "id": 1038588,
    "projectnummer": "2026118906",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden met functiewijziging, maar zonder wijziging van het aantal woongelegenheden",
@@ -45384,7 +45384,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-16",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "hLF85aGLS6eDVfqgUZ2Img",
@@ -45397,7 +45397,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026118906/inhoud-aanvraag"
   },
   {
-   "id": 1039302,
+   "id": 1039306,
    "projectnummer": "2026120220",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -45405,7 +45405,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-13",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "7dT3d3TSQI2i5U8O73WV0Q",
@@ -45418,7 +45418,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026120220/inhoud-aanvraag"
   },
   {
-   "id": 1039317,
+   "id": 1039321,
    "projectnummer": "2026120253",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -45426,7 +45426,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-29",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "aq-GKufYTru8MAYB_Y9-MQ",
@@ -45439,7 +45439,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026120253/inhoud-aanvraag"
   },
   {
-   "id": 1039349,
+   "id": 1039353,
    "projectnummer": "2026120314",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Het reliëf van de bodem aanmerkelijk wijzigen; Nieuwbouw of aanleggen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Slopen van niet vrijstaande gebouwen of constructies; Verwijderen van vrijstaande bijgebouwen, niet-overdekte lage constructies of andere beperkte handelingen; Verwijderen van vrijstaande gebouwen",
@@ -45447,7 +45447,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-05",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "6m2buc1WTxunXsp5JVRcSQ",
@@ -45464,7 +45464,7 @@
    "oo_url": "https://hoeilaart.consultatieomgeving.net/burger/nl/openbare-onderzoeken/6932b576-be53-45e7-bbf6-7bdb15358229"
   },
   {
-   "id": 1039679,
+   "id": 1039683,
    "projectnummer": "2026120752",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden met functiewijziging en met wijziging van het aantal woongelegenheden",
@@ -45472,7 +45472,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-15",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "DvsFJZtpQHioKTXvA9psDA",
@@ -45485,7 +45485,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026120752/inhoud-aanvraag"
   },
   {
-   "id": 1039727,
+   "id": 1039731,
    "projectnummer": "2026120860",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie",
@@ -45493,7 +45493,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-23",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "vvpfl_WeTZmkqjN_2lQ1jA",
@@ -45506,7 +45506,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026120860/inhoud-aanvraag"
   },
   {
-   "id": 1040190,
+   "id": 1040194,
    "projectnummer": "2026121724",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden van bijgebouwen, niet-overdekte lage constructies of wijzigen van andere beperkte handelingen; Verbouwen / Wijzigen Infrastructuur",
@@ -45514,7 +45514,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-23",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "shylJDc5R7y6uBBJ0W7enw",
@@ -45527,7 +45527,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026121724/inhoud-aanvraag"
   },
   {
-   "id": 1040671,
+   "id": 1040675,
    "projectnummer": "2026122616",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verwijderen van vrijstaande gebouwen",
@@ -45535,7 +45535,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-19",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "AxfZEhjHRdC9CPV0tTl8_Q",
@@ -45548,7 +45548,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026122616/inhoud-aanvraag"
   },
   {
-   "id": 1040784,
+   "id": 1040788,
    "projectnummer": "2026122823",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -45556,7 +45556,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-01",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "VC_qWwvxQ7-n2XWryekmlg",
@@ -45573,7 +45573,7 @@
    "oo_url": "https://hoeilaart.consultatieomgeving.net/burger/nl/openbare-onderzoeken/78a03155-e7af-458b-9b77-336a801d20f1"
   },
   {
-   "id": 1041110,
+   "id": 1041114,
    "projectnummer": "2026123421",
    "project_type_code": "OMV2017_BIJST_MILV_EXPL",
    "handeling_omschrijving": null,
@@ -45581,7 +45581,7 @@
    "omschrijving_projecttype": "Verzoek tot bijstelling van de voorwaarden door exploitant of vergunninghouder",
    "datum_indiening": "2026-10-20",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "PwL1lpMCR5mRaOyhlbzq9A",
@@ -45594,7 +45594,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026123421/inhoud-aanvraag"
   },
   {
-   "id": 1041132,
+   "id": 1041136,
    "projectnummer": "2026123472",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden met functiewijziging, maar zonder wijziging van het aantal woongelegenheden",
@@ -45602,7 +45602,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-21",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "lxdR72s_SRmCj4gvDae_7Q",
@@ -45615,7 +45615,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026123472/inhoud-aanvraag"
   },
   {
-   "id": 1041148,
+   "id": 1041152,
    "projectnummer": "2026123491",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -45623,7 +45623,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-27",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "x7lZVi6QS9Oy4dX_VfFWQA",
@@ -45636,7 +45636,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026123491/inhoud-aanvraag"
   },
   {
-   "id": 1041465,
+   "id": 1041470,
    "projectnummer": "2026124091",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -45644,7 +45644,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-07",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "fONSbX9_QxCO28sZztDVCg",
@@ -45657,7 +45657,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026124091/inhoud-aanvraag"
   },
   {
-   "id": 1041493,
+   "id": 1041498,
    "projectnummer": "2026124147",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -45665,7 +45665,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-22",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "55_G9sDGTHKdfP14-dZ66w",
@@ -45678,7 +45678,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026124147/inhoud-aanvraag"
   },
   {
-   "id": 1041587,
+   "id": 1041592,
    "projectnummer": "2026124319",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -45686,7 +45686,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-22",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "O082hHquS2astmsVQyW88w",
@@ -45699,7 +45699,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026124319/inhoud-aanvraag"
   },
   {
-   "id": 1041621,
+   "id": 1041626,
    "projectnummer": "2026124397",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwe publiciteitsinrichting (met inbegrip van vernieuwen van een bestaande vergunning)",
@@ -45707,7 +45707,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-09",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "uX2klDo5TJOZeDDvNVwd5A",
@@ -45720,7 +45720,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026124397/inhoud-aanvraag"
   },
   {
-   "id": 1041651,
+   "id": 1041656,
    "projectnummer": "2026124468",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Het reliëf van de bodem aanmerkelijk wijzigen; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Verbouwen en/of uitbreiden van bijgebouwen, niet-overdekte lage constructies of wijzigen van andere beperkte handelingen",
@@ -45728,7 +45728,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-23",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "FIW6Xi9jSkqmJZFf9aAiTg",
@@ -45741,7 +45741,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026124468/inhoud-aanvraag"
   },
   {
-   "id": 1041658,
+   "id": 1041663,
    "projectnummer": "2026124478",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en met wijzigen van aantal woongelegenheden",
@@ -45749,7 +45749,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-23",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "cqsGqxKCTQm-X9x553Hb9w",
@@ -45762,7 +45762,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026124478/inhoud-aanvraag"
   },
   {
-   "id": 1041780,
+   "id": 1041785,
    "projectnummer": "2026124695",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Slopen van niet vrijstaande gebouwen of constructies; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -45770,7 +45770,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-31",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "2Vg2dLsrSraryjg8iBFWgA",
@@ -45783,7 +45783,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026124695/inhoud-aanvraag"
   },
   {
-   "id": 1041868,
+   "id": 1041873,
    "projectnummer": "2026124877",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bomen vellen die geen deel uitmaken van een bos en/of bodemreliëf wijzigen; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -45791,7 +45791,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-28",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "LEDKocQ9RHi82qv_NlmLYQ",
@@ -45804,7 +45804,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026124877/inhoud-aanvraag"
   },
   {
-   "id": 1041885,
+   "id": 1041890,
    "projectnummer": "2026124913",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen / Wijzigen Infrastructuur",
@@ -45812,7 +45812,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-24",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "yY5sFoZjSKGNM7bgRLV6pg",
@@ -45825,7 +45825,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026124913/inhoud-aanvraag"
   },
   {
-   "id": 1042042,
+   "id": 1042047,
    "projectnummer": "2026125268",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -45833,7 +45833,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-25",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "E6vdY9-vQQWYWcoUCpBCTw",
@@ -45846,7 +45846,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026125268/inhoud-aanvraag"
   },
   {
-   "id": 1042191,
+   "id": 1042196,
    "projectnummer": "2026125574",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -45854,7 +45854,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-13",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "BBckKgq9QB6h5qJWZztcFA",
@@ -45867,7 +45867,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026125574/inhoud-aanvraag"
   },
   {
-   "id": 1042323,
+   "id": 1042328,
    "projectnummer": "2026125817",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -45875,7 +45875,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-28",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "aWc-O7fjQxaRB4NVr-Qftw",
@@ -45888,7 +45888,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026125817/inhoud-aanvraag"
   },
   {
-   "id": 1042797,
+   "id": 1042802,
    "projectnummer": "2026126753",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -45896,7 +45896,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-17",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "xm4AycQxRHeHcgsZKJRTkQ",
@@ -45909,7 +45909,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026126753/inhoud-aanvraag"
   },
   {
-   "id": 1042811,
+   "id": 1042816,
    "projectnummer": "2026126779",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -45917,7 +45917,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-28",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "1WaCJCjkQY6L5kHot_8zsw",
@@ -45930,7 +45930,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026126779/inhoud-aanvraag"
   },
   {
-   "id": 1042820,
+   "id": 1042825,
    "projectnummer": "2026126799",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Nieuwbouw of aanleggen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Slopen van niet vrijstaande gebouwen of constructies",
@@ -45938,7 +45938,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-30",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "8ECs8l_yTOa6xRGXCfGmdw",
@@ -45951,7 +45951,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026126799/inhoud-aanvraag"
   },
   {
-   "id": 1043140,
+   "id": 1043147,
    "projectnummer": "2026127411",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bomen vellen die geen deel uitmaken van een bos en/of bodemreliëf wijzigen; Verwijderen van vrijstaande gebouwen",
@@ -45959,7 +45959,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-02",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "KBw7J1tnR06Bof19XktPmg",
@@ -45972,7 +45972,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026127411/inhoud-aanvraag"
   },
   {
-   "id": 1043207,
+   "id": 1043214,
    "projectnummer": "2026127579",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -45980,7 +45980,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-02",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "6MdNJKaCRuWNH92aATHiMA",
@@ -45993,7 +45993,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026127579/inhoud-aanvraag"
   },
   {
-   "id": 1043231,
+   "id": 1043238,
    "projectnummer": "2026127615",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -46001,7 +46001,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-03",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "9m8SxRMBTvGrhp5chDPH9Q",
@@ -46014,7 +46014,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026127615/inhoud-aanvraag"
   },
   {
-   "id": 1043251,
+   "id": 1043258,
    "projectnummer": "2026127661",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Het reliëf van de bodem aanmerkelijk wijzigen; Nieuwbouw of aanleggen",
@@ -46022,7 +46022,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-30",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "NkuzGQTIS0WQ7CGkbSeH3A",
@@ -46039,7 +46039,7 @@
    "oo_url": "https://hoeilaart.consultatieomgeving.net/burger/nl/openbare-onderzoeken/2148fb2e-9562-4484-8e27-1e0a6ae7a011"
   },
   {
-   "id": 1043332,
+   "id": 1043339,
    "projectnummer": "2026127781",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Functiewijziging",
@@ -46047,7 +46047,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-09",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "4jl93d7rRtm6eOCsqzpJ-Q",
@@ -46060,7 +46060,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026127781/inhoud-aanvraag"
   },
   {
-   "id": 1043368,
+   "id": 1043375,
    "projectnummer": "2026127845",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwe publiciteitsinrichting (met inbegrip van vernieuwen van een bestaande vergunning)",
@@ -46068,7 +46068,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-09",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "l6wx_BxARaqoB53YP7GYrg",
@@ -46081,7 +46081,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026127845/inhoud-aanvraag"
   },
   {
-   "id": 1043403,
+   "id": 1043410,
    "projectnummer": "2026127922",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -46089,7 +46089,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-10-30",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "ed0c2LpUQ5WpQ7cNWqR-og",
@@ -46102,7 +46102,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026127922/inhoud-aanvraag"
   },
   {
-   "id": 1043589,
+   "id": 1043596,
    "projectnummer": "2026128345",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Verwijderen van vrijstaande gebouwen",
@@ -46110,7 +46110,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-12",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "Wnicv-nYR3mArr6wJXPPBA",
@@ -46123,7 +46123,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026128345/inhoud-aanvraag"
   },
   {
-   "id": 1043746,
+   "id": 1043754,
    "projectnummer": "2026128678",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -46131,7 +46131,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-13",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "F3fsN4_nQZePiZ-ze7dUQg",
@@ -46144,7 +46144,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026128678/inhoud-aanvraag"
   },
   {
-   "id": 1043763,
+   "id": 1043771,
    "projectnummer": "2026128731",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -46152,7 +46152,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-03",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "utqEGOHWQoC-rFcWtzaZiw",
@@ -46165,7 +46165,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026128731/inhoud-aanvraag"
   },
   {
-   "id": 1043817,
+   "id": 1043825,
    "projectnummer": "2026128841",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -46173,7 +46173,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-03",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "St0T9rQkS4am4KkiS-iLdQ",
@@ -46186,7 +46186,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026128841/inhoud-aanvraag"
   },
   {
-   "id": 1043904,
+   "id": 1043912,
    "projectnummer": "2026129062",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden met functiewijziging, maar zonder wijziging van het aantal woongelegenheden; Verbouwen en/of uitbreiden van bijgebouwen en niet overdekte lage constructies; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -46194,7 +46194,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-03",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "zJ-34LZaSECYJTDNWFWFAA",
@@ -46211,7 +46211,7 @@
    "oo_url": "https://hoeilaart.consultatieomgeving.net/burger/nl/openbare-onderzoeken/aa7a58db-c76b-4bbe-93f8-bed45c5e5548"
   },
   {
-   "id": 1044612,
+   "id": 1044621,
    "projectnummer": "2026130479",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Slopen van niet vrijstaande gebouwen of constructies",
@@ -46219,7 +46219,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-07",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "rlkpu4ruTX66Kbjbp17_wA",
@@ -46232,7 +46232,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026130479/inhoud-aanvraag"
   },
   {
-   "id": 1044617,
+   "id": 1044626,
    "projectnummer": "2026130488",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -46240,7 +46240,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-07",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "3iIKBzscQXqCttOGWhyT8A",
@@ -46253,7 +46253,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026130488/inhoud-aanvraag"
   },
   {
-   "id": 1044742,
+   "id": 1044751,
    "projectnummer": "2026130791",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Handelingen in of aan een gebouw, zonder volume- of oppervlaktewijziging",
@@ -46261,7 +46261,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-08",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "gX0Dj42LQhWiFk1O_Um_4g",
@@ -46274,7 +46274,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026130791/inhoud-aanvraag"
   },
   {
-   "id": 1044938,
+   "id": 1044948,
    "projectnummer": "2026131179",
    "project_type_code": "OMV2017_MELDING",
    "handeling_omschrijving": "Starten van een ondergeschikte wooneenheid",
@@ -46282,7 +46282,7 @@
    "omschrijving_projecttype": "Melding omgevingsproject",
    "datum_indiening": "2026-11-09",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "ZLx9CkJ9T6mr37p3sO6wrQ",
@@ -46295,7 +46295,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026131179/inhoud-aanvraag"
   },
   {
-   "id": 1044996,
+   "id": 1045006,
    "projectnummer": "2026131318",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -46303,7 +46303,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-10",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "Xt6rYH6MT7C__gEe_MdtRQ",
@@ -46316,7 +46316,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026131318/inhoud-aanvraag"
   },
   {
-   "id": 1045077,
+   "id": 1045088,
    "projectnummer": "2026131491",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw of aanleggen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Verbouwen / Wijzigen Infrastructuur",
@@ -46324,7 +46324,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-13",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "m5Wmo5t9TUGh6SHvr_ik4A",
@@ -46337,7 +46337,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026131491/inhoud-aanvraag"
   },
   {
-   "id": 1045274,
+   "id": 1045287,
    "projectnummer": "2026131922",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden; Verwijderen van vrijstaande gebouwen",
@@ -46345,7 +46345,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-23",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "UiXZAx9BQaemPg0PjrqG5w",
@@ -46358,7 +46358,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026131922/inhoud-aanvraag"
   },
   {
-   "id": 1045307,
+   "id": 1045320,
    "projectnummer": "2026132000",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -46366,7 +46366,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-11",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "P7gxzEw_SzC3tVJCtOqDoQ",
@@ -46379,7 +46379,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026132000/inhoud-aanvraag"
   },
   {
-   "id": 1045350,
+   "id": 1045363,
    "projectnummer": "2026132111",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Verbouwen en/of uitbreiden van bijgebouwen, niet-overdekte lage constructies of wijzigen van andere beperkte handelingen; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -46387,7 +46387,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-15",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "nob-fMBMSYyhnm3Cq7tysw",
@@ -46400,7 +46400,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026132111/inhoud-aanvraag"
   },
   {
-   "id": 1045402,
+   "id": 1045415,
    "projectnummer": "2026132220",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Het reliëf van de bodem aanmerkelijk wijzigen",
@@ -46408,7 +46408,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-12",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "x9WMsyBAQ92vsym5aHa53w",
@@ -46421,7 +46421,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026132220/inhoud-aanvraag"
   },
   {
-   "id": 1045496,
+   "id": 1045510,
    "projectnummer": "2026132399",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -46429,7 +46429,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-18",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "z7FyuzgFT5KYnOLS33dEZg",
@@ -46442,7 +46442,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026132399/inhoud-aanvraag"
   },
   {
-   "id": 1045717,
+   "id": 1045732,
    "projectnummer": "2026132858",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -46450,7 +46450,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-18",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "XSN2Z5X7R0e4oRFW-VYiTg",
@@ -46463,7 +46463,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026132858/inhoud-aanvraag"
   },
   {
-   "id": 1045724,
+   "id": 1045739,
    "projectnummer": "2026132868",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -46471,7 +46471,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-17",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "lSL41wSuQM-lFgsc67dnng",
@@ -46484,7 +46484,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026132868/inhoud-aanvraag"
   },
   {
-   "id": 1045729,
+   "id": 1045744,
    "projectnummer": "2026132884",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie",
@@ -46492,7 +46492,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-19",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "CyImY5S9Sm6cCjoxXNZA-g",
@@ -46505,7 +46505,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026132884/inhoud-aanvraag"
   },
   {
-   "id": 1045805,
+   "id": 1045820,
    "projectnummer": "2026133032",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -46513,7 +46513,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-16",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "snbX40yXROyMjsPgnuDeTQ",
@@ -46526,7 +46526,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026133032/inhoud-aanvraag"
   },
   {
-   "id": 1046035,
+   "id": 1046050,
    "projectnummer": "2026133612",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Het reliëf van de bodem aanmerkelijk wijzigen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Slopen van niet vrijstaande gebouwen of constructies",
@@ -46534,7 +46534,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-19",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "rDY1uRNmQOCtMg7qa_HqPw",
@@ -46547,7 +46547,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026133612/inhoud-aanvraag"
   },
   {
-   "id": 1046187,
+   "id": 1046202,
    "projectnummer": "2026133926",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -46555,7 +46555,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-18",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "EZSiQtVSSKKdVs5xyYnQKA",
@@ -46568,7 +46568,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026133926/inhoud-aanvraag"
   },
   {
-   "id": 1046225,
+   "id": 1046240,
    "projectnummer": "2026134027",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -46576,7 +46576,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-18",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "p5KgUjqDTbSHAUMDDbAzkQ",
@@ -46589,7 +46589,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026134027/inhoud-aanvraag"
   },
   {
-   "id": 1046264,
+   "id": 1046280,
    "projectnummer": "2026134154",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -46597,7 +46597,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-20",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "9FPs0F6aShOJnBfiApM4wg",
@@ -46610,7 +46610,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026134154/inhoud-aanvraag"
   },
   {
-   "id": 1046303,
+   "id": 1046319,
    "projectnummer": "2026134250",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -46618,7 +46618,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-17",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "fFz9Nq8_RRWFkSeCCaCo0A",
@@ -46631,7 +46631,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026134250/inhoud-aanvraag"
   },
   {
-   "id": 1046350,
+   "id": 1046366,
    "projectnummer": "2026134359",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -46639,7 +46639,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-24",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "DisiJsEKRviT5meHnHxXaA",
@@ -46652,7 +46652,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026134359/inhoud-aanvraag"
   },
   {
-   "id": 1046377,
+   "id": 1046393,
    "projectnummer": "2026134408",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen en niet overdekte lage constructie",
@@ -46660,7 +46660,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-18",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "qyEHbQIjSh-e2Y7IBkuUrw",
@@ -46673,7 +46673,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026134408/inhoud-aanvraag"
   },
   {
-   "id": 1046451,
+   "id": 1046467,
    "projectnummer": "2026134628",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Het reliëf van de bodem aanmerkelijk wijzigen",
@@ -46681,7 +46681,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-19",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "OQUoutiVTNKxHP9pySxYbA",
@@ -46694,7 +46694,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026134628/inhoud-aanvraag"
   },
   {
-   "id": 1046488,
+   "id": 1046505,
    "projectnummer": "2026134722",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -46702,7 +46702,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-18",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "ohzW1S9pRUGUyQEfnWPoVA",
@@ -46715,7 +46715,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026134722/inhoud-aanvraag"
   },
   {
-   "id": 1046652,
+   "id": 1046669,
    "projectnummer": "2026135104",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -46723,7 +46723,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-20",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "ELyvJ7tmR3-lmm2ZghYXnA",
@@ -46736,7 +46736,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026135104/inhoud-aanvraag"
   },
   {
-   "id": 1046728,
+   "id": 1046745,
    "projectnummer": "2026135286",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bomen vellen die geen deel uitmaken van een bos en/of bodemreliëf wijzigen",
@@ -46744,7 +46744,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-20",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "OEpvyFS0RWqes1YH1FYlxw",
@@ -46757,7 +46757,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026135286/inhoud-aanvraag"
   },
   {
-   "id": 1046856,
+   "id": 1046875,
    "projectnummer": "2026135627",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -46765,7 +46765,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-23",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "B1ywHb1zRWS_HEl4oImGGg",
@@ -46778,7 +46778,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026135627/inhoud-aanvraag"
   },
   {
-   "id": 1046865,
+   "id": 1046884,
    "projectnummer": "2026135648",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -46786,7 +46786,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-24",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "AMMGiwiDRFGJbAaNN70DIQ",
@@ -46799,7 +46799,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026135648/inhoud-aanvraag"
   },
   {
-   "id": 1047015,
+   "id": 1047036,
    "projectnummer": "2026136040",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -46807,7 +46807,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-23",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "GJ16QknMQyqE2Wb_pr_L7g",
@@ -46820,7 +46820,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026136040/inhoud-aanvraag"
   },
   {
-   "id": 1047051,
+   "id": 1047073,
    "projectnummer": "2026136128",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -46828,7 +46828,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-24",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "eLwhMA8zQsuOu6Gu7M4xIw",
@@ -46841,7 +46841,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026136128/inhoud-aanvraag"
   },
   {
-   "id": 1047101,
+   "id": 1047123,
    "projectnummer": "2026136252",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -46849,7 +46849,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-23",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "t8VVJAE5SESeGWHvWsHoPA",
@@ -46862,7 +46862,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026136252/inhoud-aanvraag"
   },
   {
-   "id": 1047185,
+   "id": 1047208,
    "projectnummer": "2026136477",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Hoogstammige bomen vellen die geen deel uitmaken van een bos; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -46870,7 +46870,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-23",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "xpWktMSmR-K2fBZS53uKhA",
@@ -46883,7 +46883,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026136477/inhoud-aanvraag"
   },
   {
-   "id": 1047220,
+   "id": 1047243,
    "projectnummer": "2026136561",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Slopen van niet vrijstaande gebouwen of constructies; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -46891,7 +46891,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-24",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "YxgIdqYVTjme2HMbb08GmA",
@@ -46912,7 +46912,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2019-04-10",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "akBCy-3gQiW_NoqqzKy1AQ",
@@ -46933,7 +46933,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2019-09-23",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "ZCsFBudmS7C07MXfu92_Yg",
@@ -46954,7 +46954,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2021-04-27",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "_4nZTb1rRn-4qTJdLtiazA",
@@ -46975,7 +46975,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2021-08-30",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "Gsvg1hgEQv6Rv3nbqL046A",
@@ -46996,7 +46996,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2023-09-26",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "sCaHUMspRa2mlzD7q-p1Ig",
@@ -47017,7 +47017,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2024-06-07",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "GHz9-8lBQm6B16lmv2EsVw",
@@ -47038,7 +47038,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2024-08-20",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "4y9M_i1LTmiYLUjuO_5i8Q",
@@ -47059,7 +47059,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2025-01-07",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "RVVB",
    "fase_huidige_toestand": "Na RVVB",
    "voorwerp_uuid": "0tu-nkYuTxKICQcUfGa13w",
@@ -47080,7 +47080,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2025-11-30",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "h-6fD85ZTS-0SG70NhdfcQ",
@@ -47101,7 +47101,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-02-25",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "2TPHt3ERQneS25wSuRE0Kg",
@@ -47122,7 +47122,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-05-12",
    "huidige_toestand": "In behandeling (na beroep)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Provincie Vlaams-Brabant",
    "fase_huidige_toestand": "Laatste Aanleg",
    "voorwerp_uuid": "3QlBaALeQ86Srmpa-B-mrQ",
@@ -47135,7 +47135,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026061024/inhoud-aanvraag"
   },
   {
-   "id": 1013063,
+   "id": 1013064,
    "projectnummer": "2026077246",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47143,7 +47143,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-06-19",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "hxyRPy_DRKCwwIrI6prByg",
@@ -47156,7 +47156,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026077246/inhoud-aanvraag"
   },
   {
-   "id": 1021223,
+   "id": 1021224,
    "projectnummer": "2026089078",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47164,7 +47164,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-07-19",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "YoOOGz5OSSyr8EZ_duAb6g",
@@ -47177,7 +47177,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026089078/inhoud-aanvraag"
   },
   {
-   "id": 1027523,
+   "id": 1027525,
    "projectnummer": "2026100131",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47185,7 +47185,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-08-27",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "fFODRnuiTlS8JuaSh2vhAQ",
@@ -47198,7 +47198,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026100131/inhoud-aanvraag"
   },
   {
-   "id": 1027703,
+   "id": 1027705,
    "projectnummer": "2026100396",
    "project_type_code": "OMV2017_VK_BIJSTELLING",
    "handeling_omschrijving": "Bijstelling van een verkaveling",
@@ -47206,7 +47206,7 @@
    "omschrijving_projecttype": "Bijstelling van een bestaande verkaveling",
    "datum_indiening": "2026-09-10",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "rAOeDLrGQiiwq-vvPgWM7g",
@@ -47219,7 +47219,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026100396/inhoud-aanvraag"
   },
   {
-   "id": 1029186,
+   "id": 1029188,
    "projectnummer": "2026102734",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47227,7 +47227,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-09-09",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "2g2hgR1gR9mTEoPkXQrBWg",
@@ -47240,7 +47240,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026102734/inhoud-aanvraag"
   },
   {
-   "id": 1030616,
+   "id": 1030619,
    "projectnummer": "2026105068",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47248,7 +47248,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-09-11",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "2CRxJp1hTXuctVCoghsSMg",
@@ -47261,7 +47261,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026105068/inhoud-aanvraag"
   },
   {
-   "id": 1030814,
+   "id": 1030817,
    "projectnummer": "2026105447",
    "project_type_code": "OMV2017_VK_BIJSTELLING",
    "handeling_omschrijving": "Bijstelling van een verkaveling",
@@ -47269,7 +47269,7 @@
    "omschrijving_projecttype": "Bijstelling van een bestaande verkaveling",
    "datum_indiening": "2026-09-15",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "vXfY22LYRTSuuF7El6C2FQ",
@@ -47282,7 +47282,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026105447/inhoud-aanvraag"
   },
   {
-   "id": 1031187,
+   "id": 1031190,
    "projectnummer": "2026106099",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47290,7 +47290,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-09-19",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "BDKf6sC3T5uCCFpwiuYZZg",
@@ -47303,7 +47303,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026106099/inhoud-aanvraag"
   },
   {
-   "id": 1032173,
+   "id": 1032176,
    "projectnummer": "2026107642",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47311,7 +47311,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-09-25",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "9JXkW8cQRTq-VGDtW9mNQg",
@@ -47324,7 +47324,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026107642/inhoud-aanvraag"
   },
   {
-   "id": 1033350,
+   "id": 1033353,
    "projectnummer": "2026109689",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47332,7 +47332,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-10-28",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "pcFGnKo2Rtys02KmeQDGWg",
@@ -47345,7 +47345,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026109689/inhoud-aanvraag"
   },
   {
-   "id": 1035171,
+   "id": 1035174,
    "projectnummer": "2026112832",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47353,7 +47353,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-09-24",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Huldenberg",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "JGuyBBUMROSs9OyupYZYmQ",
@@ -47370,7 +47370,7 @@
    "oo_url": "https://huldenberg.consultatieomgeving.net/burger/nl/openbare-onderzoeken/d80e9baa-fbb3-4144-95fc-7938cf3c6b0c"
   },
   {
-   "id": 1040237,
+   "id": 1040241,
    "projectnummer": "2026121811",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47378,7 +47378,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-10-26",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Bertem",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "9Vs5-zrRSBeQqQQZiDkIkA",
@@ -47391,7 +47391,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026121811/inhoud-aanvraag"
   },
   {
-   "id": 1041767,
+   "id": 1041772,
    "projectnummer": "2026124666",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47399,7 +47399,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-11-09",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "Kx554L4fRaek49P87SlJPw",
@@ -47412,7 +47412,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026124666/inhoud-aanvraag"
   },
   {
-   "id": 1042558,
+   "id": 1042563,
    "projectnummer": "2026126266",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47420,7 +47420,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-11-19",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "rAxk2-kMRj2xJSs8CEUmUA",
@@ -47433,7 +47433,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026126266/inhoud-aanvraag"
   },
   {
-   "id": 1044077,
+   "id": 1044086,
    "projectnummer": "2026129387",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47441,7 +47441,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-11-17",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Overijse",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "Qb7CJ8b5Q-23VBbiwF9Vqg",
@@ -47454,7 +47454,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026129387/inhoud-aanvraag"
   },
   {
-   "id": 1045381,
+   "id": 1045394,
    "projectnummer": "2026132166",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47462,7 +47462,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-11-12",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "FQddPgG-S9aMTxMKxGBS4w",
@@ -47475,7 +47475,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026132166/inhoud-aanvraag"
   },
   {
-   "id": 1046263,
+   "id": 1046279,
    "projectnummer": "2026134153",
    "project_type_code": "OMV2017_VK_NIEUW",
    "handeling_omschrijving": "Nieuwe verkaveling",
@@ -47483,7 +47483,7 @@
    "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
    "datum_indiening": "2026-11-19",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "zKhsUst7REiOghcVIvTBrg",
@@ -47496,7 +47496,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026134153/inhoud-aanvraag"
   },
   {
-   "id": 1047054,
+   "id": 1047076,
    "projectnummer": "2026136138",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bomen vellen die geen deel uitmaken van een bos en/of bodemreliëf wijzigen; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
@@ -47504,7 +47504,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-26",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "3I4nW10OSuG1XkPqzROjGw",
@@ -47517,7 +47517,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026136138/inhoud-aanvraag"
   },
   {
-   "id": 1047243,
+   "id": 1047266,
    "projectnummer": "2026136629",
    "project_type_code": "OMV2017_MELDING",
    "handeling_omschrijving": "Handelingen in of aan een gebouw, zonder volume- of oppervlaktewijziging; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Verbouwen en/of uitbreiden van bijgebouwen, niet-overdekte lage constructies of wijzigen van andere beperkte handelingen",
@@ -47525,7 +47525,7 @@
    "omschrijving_projecttype": "Melding omgevingsproject",
    "datum_indiening": "2026-11-26",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "MWzLIusiRy-tJjIPEU1yuw",
@@ -47538,7 +47538,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026136629/inhoud-aanvraag"
   },
   {
-   "id": 1047533,
+   "id": 1047559,
    "projectnummer": "2026137574",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -47546,7 +47546,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-26",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "fM8Ia7I1QZS2-JH0tYAc6g",
@@ -47559,7 +47559,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026137574/inhoud-aanvraag"
   },
   {
-   "id": 1021192,
+   "id": 1021193,
    "projectnummer": "2026089019",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Het reliëf van de bodem aanmerkelijk wijzigen; Verbouwen en/of uitbreiden van bijgebouwen en niet overdekte lage constructies; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -47567,7 +47567,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-27",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "MVCla2-rQY-eq_4nFkJ-Mg",
@@ -47580,7 +47580,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026089019/inhoud-aanvraag"
   },
   {
-   "id": 1047455,
+   "id": 1047481,
    "projectnummer": "2026137307",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden",
@@ -47588,7 +47588,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-27",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Hoeilaart",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "Jt-JazKmT7S-up-JPRXXXQ",
@@ -47601,7 +47601,7 @@
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026137307/inhoud-aanvraag"
   },
   {
-   "id": 1047699,
+   "id": 1047734,
    "projectnummer": "2026138234",
    "project_type_code": "OMV2019_AANVRAAG",
    "handeling_omschrijving": "Bouwen of herbouwen",
@@ -47609,7 +47609,7 @@
    "omschrijving_projecttype": "Aanvraag omgevingsproject",
    "datum_indiening": "2026-11-27",
    "huidige_toestand": "In behandeling (in eerste aanleg)",
-   "datum_huidige_toestand": "2026-11-28",
+   "datum_huidige_toestand": "2026-11-29",
    "vvo_huidige_toestand": "Tervuren",
    "fase_huidige_toestand": "Eerste Aanleg",
    "voorwerp_uuid": "YfQgQYmITVCgyxT32HaACA",
@@ -47620,6 +47620,27 @@
    "lon": 4.522221,
    "lat": 50.818544,
    "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026138234/inhoud-aanvraag"
+  },
+  {
+   "id": 1047697,
+   "projectnummer": "2026138081",
+   "project_type_code": "OMV2019_AANVRAAG",
+   "handeling_omschrijving": "Functiewijziging zonder verbouwingswerken",
+   "aanvrager": "Natuurlijk perso(o)n(en)",
+   "omschrijving_projecttype": "Aanvraag omgevingsproject",
+   "datum_indiening": "2026-11-28",
+   "huidige_toestand": "In behandeling (in eerste aanleg)",
+   "datum_huidige_toestand": "2026-11-29",
+   "vvo_huidige_toestand": "Tervuren",
+   "fase_huidige_toestand": "Eerste Aanleg",
+   "voorwerp_uuid": "3YqkdvhLT2uQ1xku9-J8aA",
+   "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026138081",
+   "laag": "stedenbouwkundig",
+   "commune": "Tervuren",
+   "beslissingsdatum": null,
+   "lon": 4.563039,
+   "lat": 50.818312,
+   "inzage_url": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026138081/inhoud-aanvraag"
   },
   {
    "projectnummer": "OMV_2026102968",
